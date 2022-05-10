@@ -1,0 +1,10 @@
+# ENGINEERING EXPLORATION
+ ## COURSE PROJECT
+### 1.TEAM INFO
+TEAM - 06
+
+
+
+|SI.NO |     NAME  | USN  |   ROLL NO|E MAIL   | MOBILE NUMBER |
+|------|-----------|------|----------|---------|---------------|
+|01 |ANKUSH|01FE21BEC144|1341|01FE21BEC144@KLETECH.AC.IN|7411949799|
