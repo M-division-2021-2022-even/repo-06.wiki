@@ -1,4 +1,4 @@
-# Question and Answer
+# 1.1 Question and Answer
 |Sl.no|Questions|Answers|Objective/Function/constraints|
 |-----|---------|-------|------------------------------|
 |1|How it should look like?|It should be innovative and attractive|Objective|
@@ -20,3 +20,5 @@
 |17|battery operated?|Yes|Function|
 |18|Do you want any logo/design on your clock?|Yes|Function|
 |19|What do you expect from your clock?|accurate and  correct time|Objective|
+
+## 
