@@ -14,7 +14,4 @@ TEAM - 06
 
 ## ## PERTINENT INFORMATION
 
-|SI.NO|Working|Components or parts used | Mechanism|links/images|
-|----|-----|---------|--------|------|
-||Mechanical|Electronics||||
     
