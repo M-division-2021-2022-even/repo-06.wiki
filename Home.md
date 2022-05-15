@@ -72,6 +72,50 @@ TEAM - 06
  It works on the principle of gear mechanism where there are 3 compound gears showing timing in an analog clock using arduino
 
 
+3. Linear clock
+
+LINK:https://youtu.be/nlWimTrtGf0
+
+HOW DOES IT WORK:
+
+when the unit is turned on , the stepper run the racks back until the limit switches on the left side are triggered . this sets the position to zero . the steppers then runs the racks forward until 1 is centered on the hour panel and 00 is centered on the minute panel.
+
+Once the hour and minute is centered, the racks move forward in time. A full position move on the bottom at full speed every 5 minutes, and a full position move on the top every hour.
+
+The momentary switches (pins 6-7) to move the racks forward by one position (about 147 steps), then continue with the clock counting.
+The hour and minute movements have counters that send the bars back to the left limit switches and reset them to zero once hour has gone past 12, and the minutes have gone past 55.
+
+
+IMAGE:
+![WhatsApp Image 2022-05-15 at 10 14 36 PM](https://user-images.githubusercontent.com/104998831/168484143-fff2be1e-f469-4548-8486-8e2c406ffc95.jpeg)
+
+
+
+
+   
+![WhatsApp Image 2022-05-15 at 9 59 28 PM](https://user-images.githubusercontent.com/104998831/168483410-92046cb5-014f-4348-9ccd-eacaaffff884.jpeg)
+
+
+COMPONENTS :
+
+Panels: 6mm thick 6061 aluminum (presumably plywood would work too)
+
+number panel : 3mm plywood
+
+gears
+
+Arduino mega
+
+5v stepper motor
+
+limit switches 4
+
+momentary switches 2
+
+magnifiers
+
+
+MECHANISM : rack and pinion mechanism with gears
 
 
 
