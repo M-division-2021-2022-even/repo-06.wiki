@@ -13,4 +13,155 @@ TEAM - 06
 |04|ABHISHEK S ANGADI|01FE21BCI004|1311|01FE21BCI004@KLETECH.AC.IN|9900527255|
 
 ## PERTINENT INFORMATION
+
+1.  TITLE: PENDULUM CLOCK
+
+    LINK: https://youtu.be/K4uU1BzkiH0 
+
+    How does it work:  Every mechanical clock needs energy to run. Winding your clock actually winds an internal mainspring. When the mainspring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement.
+
+Most of the mechanical clocks work on the principle of forced harmonic oscillation using a simple pendulum or a spring mass loaded system
+
+   VIDEO/IMAGE:
+
+![image](https://user-images.githubusercontent.com/104998831/168459459-107e9ceb-4531-43d0-acf6-b3ac4d5caedc.png)
+
+
+  COMPONENTS: 
+
+  Gear train
+  mainspring
+  balance wheel
+  pendulum
+  moon phase dial
+  clock hands
+  stepper motor
+  
+  MECHANISM: it works on gear mechanism
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     
