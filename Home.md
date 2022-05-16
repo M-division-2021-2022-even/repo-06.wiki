@@ -14,65 +14,9 @@ TEAM - 06
 
 ## PERTINENT INFORMATION
 
-1.  TITLE: PENDULUM CLOCK
-
-    LINK: https://youtu.be/K4uU1BzkiH0 
-
-    How does it work  :  Every mechanical clock needs energy to run. Winding your clock actually winds an internal mainspring. When the mainspring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement.
-
-    Most of the mechanical clocks work on the principle of forced harmonic oscillation using a simple pendulum or a spring mass loaded system
-
-   VIDEO/IMAGE:
-
-![image](https://user-images.githubusercontent.com/104998831/168459459-107e9ceb-4531-43d0-acf6-b3ac4d5caedc.png)
 
 
-  COMPONENTS: 
-
-  Gear train
-
-  mainspring
-
-  balance wheel
-
-  pendulum
-
-  moon phase dial
-
-  clock hands
-
-  stepper motor
-  
-  MECHANISM: it works on gear mechanism
-
-2. TITLE: GEAR CLOCK
-
-  LINK: https://youtu.be/sqGwIec4I80
-
-  How does it work: it works on the principle of gear mechanism and shows time accordingly 
-  
-
-  IMAGE/VIDEO : 
-![image](https://user-images.githubusercontent.com/104998831/168459910-97b89d7d-e152-410f-a42e-6b222f1f0600.png)
- 
-
-  COMPONENTS :
-
-  Arduino mega
-
-  Stepper motor
-
-  breadboard
-
-  gears
-
-
- MECHANISM:
-
- It works on the principle of gear mechanism where there are 3 compound gears showing timing in an analog clock using arduino
-
-
-3. Linear clock
+1. Linear clock
 
 LINK:https://youtu.be/nlWimTrtGf0
 
@@ -118,7 +62,7 @@ magnifiers
 MECHANISM : rack and pinion mechanism with gears
 
 
- 4. TITLE-Steampunk Analog Gauge Moonphase Voltmeter Clock
+ 2. TITLE-Steampunk Analog Gauge Moonphase Voltmeter Clock
           
 ![image](https://user-images.githubusercontent.com/105208983/168533236-f71d71d9-caf8-4891-b4d4-f4968f1dbe56.png)
 
@@ -207,33 +151,65 @@ https://www.instructables.com/Steampunk-Analog-Gauge-Moonphase-Clock/
 ![image](https://user-images.githubusercontent.com/105208983/168533862-9a7f96cc-dd2a-4662-af14-6d6b8a60bdbe.png)
 
 
- For more details visit- https://www.instructables.com  
+ For more details visit- https://www.instructables.com 
 
 
+3.  TITLE: PENDULUM CLOCK
+
+    LINK: https://youtu.be/K4uU1BzkiH0 
+
+    How does it work  :  Every mechanical clock needs energy to run. Winding your clock actually winds an internal mainspring. When the mainspring slowly unwinds, it puts a series of parts in motion which results in the turning of the gears. Perhaps the most important component inside a mechanical clock is known as the escapement.
+
+    Most of the mechanical clocks work on the principle of forced harmonic oscillation using a simple pendulum or a spring mass loaded system
+
+   VIDEO/IMAGE:
+
+![image](https://user-images.githubusercontent.com/104998831/168459459-107e9ceb-4531-43d0-acf6-b3ac4d5caedc.png)
 
 
+  COMPONENTS: 
+
+  Gear train
+
+  mainspring
+
+  balance wheel
+
+  pendulum
+
+  moon phase dial
+
+  clock hands
+
+  stepper motor
+  
+  MECHANISM: it works on gear mechanism
+
+4. TITLE: GEAR CLOCK
+
+  LINK: https://youtu.be/sqGwIec4I80
+
+  How does it work: it works on the principle of gear mechanism and shows time accordingly 
+  
+
+  IMAGE/VIDEO : 
+![image](https://user-images.githubusercontent.com/104998831/168459910-97b89d7d-e152-410f-a42e-6b222f1f0600.png)
+ 
+
+  COMPONENTS :
+
+  Arduino mega
+
+  Stepper motor
+
+  breadboard
+
+  gears
 
 
+ MECHANISM:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ It works on the principle of gear mechanism where there are 3 compound gears showing timing in an analog clock using arduino
 
 
 
