@@ -117,12 +117,13 @@ magnifiers
 
 MECHANISM : rack and pinion mechanism with gears
 
-****# 4. TITLE-Steampunk Analog Gauge Moonphase Voltmeter Clock
+
+ 4. TITLE-Steampunk Analog Gauge Moonphase Voltmeter Clock
           
 ![image](https://user-images.githubusercontent.com/105208983/168533236-f71d71d9-caf8-4891-b4d4-f4968f1dbe56.png)
 
 
-## 3D Model Description:
+ 3D Model Description:
 * Steampunk moonphase voltmeter clock project is based on the voltmeter clock concept.
 
 * It is built using an old telephone box, three analog gauges, switches, a viewport and a wind-up mechanism.
@@ -138,7 +139,7 @@ MECHANISM : rack and pinion mechanism with gears
 ## The working clock is present in this video:
  https://youtu.be/k7PHsrUM0Pw
 
-## Project contains:-
+ Project contains:-
 1. Three vintage round analog volt meters
 2. A five way switch
 3. Arduino Mega
@@ -161,43 +162,43 @@ MECHANISM : rack and pinion mechanism with gears
 20.An early 1900s oak telephone box
 21.Solder
 
-## Steps involved:-
-1) ### The gauges-The first to be done is to get the Arduino to move the gauges. This is really
+ Steps involved:-
+1) The gauges-The first to be done is to get the Arduino to move the gauges. This is really
 straight forward once you figure out how many amps (milliamps) are required to move the needle to full scale.
 ![image](https://user-images.githubusercontent.com/105208983/168533348-43f0cc1d-bfaf-46c6-836e-7d709d481e6e.png)
 ![image](https://user-images.githubusercontent.com/105208983/168533364-e469c628-57cf-42b9-a305-0f2022a0401b.png)
 
 
-2)### Make It Tick-Now that the gauge is moving, let's make it tick in the very simplest of
+2) Make It Tick-Now that the gauge is moving, let's make it tick in the very simplest of
 ways. The following piece of code just delays for a second and then calls a function that updates the gauge. The gauge update routine just increments a PWM value by 4 counts and then outputs it to the gauge. This repeats until the PWM value exceeds 240 at which point it is set t to zero to return the gauge needle and the process repeats........ 
 ![image](https://user-images.githubusercontent.com/105208983/168487070-1a34bf8c-c522-48f7-b204- b5e51f3229bb.png)
 
-3)### The Real Time Clock Chip-Now that the gauges are working you need some code to make a clock.
+3) The Real Time Clock Chip-Now that the gauges are working you need some code to make a clock.
 Really convenient little board called the chronodot that contains the DS3231 chip, battery slot, battery and circuitry in a dip format board. Very convenient. You don't have to use this, as a matter of fact, the first one I set up I used the DS3231 chip soldered to an SOIC to DIP adapter board and a separate battery holder. I like the chronodot much better because it is all integrated and ended up being much smaller too.
  ![image](https://user-images.githubusercontent.com/105208983/168487027-6ff07dab-14cd-4089-b519- dfdf1506b3bd.png)
 
-4)### The Real Time Clock (RTC)-What you want to do here is to connect the chronodot to a suitable
+4) The Real Time Clock (RTC)-What you want to do here is to connect the chronodot to a suitable
 power source and to the Arduino, upload a piece of code to the arduino and get it talking to the DS3231. There's a schematic below that should get you hooked up right away. You don't have to connect the square wave pin now for this code to work. We'll use it later to get the gauges ticking.
 ![image](https://user-images.githubusercontent.com/105208983/168533457-e6e311f9-2798-4ccf-8b92-5df41ee7b4bb.png)
 ![image](https://user-images.githubusercontent.com/105208983/168533482-d4d2f5b9-bdbd-495a-8a28-3ba46132ccf5.png)
 
 
-5)### Another Step Closer to Putting It All Together-Now that we can read the time from the RTC
+5) Another Step Closer to Putting It All Together-Now that we can read the time from the RTC
 and we can move the gauges with PWM, we need to convert the reading from the clock chip into pwm values so that the gauges read hours minutes and seconds. I decided that I would read the RTC and update the gauges every second. 
 ![image](https://user-images.githubusercontent.com/105208983/168533538-eb7f0d98-8523-4610-9763-c30e7a777670.png)
 
 
-6)### The Rotary Encoders-The rotary encoders are used primarily to set the time, but are useful
+6) The Rotary Encoders-The rotary encoders are used primarily to set the time, but are useful
 for other things as well. They have a momentary normally open pushbutton built into them too. With three of them, we can read combinations of button presses, rotary motion with and without the button pressed etc. Very cool little encoders. 
 ![image](https://user-images.githubusercontent.com/105208983/168533600-aaea2769-dfc2-4618-aceb-f8bae562ecd5.png)
 
 
-7)### Using the Rotary Encoders to Set the Hours
+7) Using the Rotary Encoders to Set the Hours
 
-## Source of information-
+ Source of information-
 https://www.instructables.com/Steampunk-Analog-Gauge-Moonphase-Clock/
 
-## Related images-
+ Related images-
 ![image](https://user-images.githubusercontent.com/105208983/168533749-ae484cca-fe01-4794-9a3b-50a72afd8110.png)
 ![image](https://user-images.githubusercontent.com/105208983/168533765-07bd206c-039c-45af-9153-80db133a19f9.png)
 ![image](https://user-images.githubusercontent.com/105208983/168533784-dde3d83e-ba17-46d2-a358-e7420775a548.png)
@@ -206,7 +207,7 @@ https://www.instructables.com/Steampunk-Analog-Gauge-Moonphase-Clock/
 ![image](https://user-images.githubusercontent.com/105208983/168533862-9a7f96cc-dd2a-4662-af14-6d6b8a60bdbe.png)
 
 
-## For more details visit- https://www.instructables.com  
+ For more details visit- https://www.instructables.com  
 
 
 
