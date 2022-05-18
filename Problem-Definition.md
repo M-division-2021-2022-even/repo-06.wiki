@@ -21,7 +21,7 @@ Sl.no | Questions | Answers | Objective/Function/constraints
 18 | Do you want any logo/design on your clock? | Yes | Function
 19 | What do you expect from your clock? | accurate and correct time | Objective
 
-## Identify Objectives
+## 1.1 Identify Objectives
 SI.NO | Objectives
 -- | --
 1 | It should be innovative and attractive
