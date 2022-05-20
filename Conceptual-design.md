@@ -18,6 +18,11 @@ Sl no | Functions from User Perspective | Functions from Designer perspective
   |  |   | Button to turn on/off the indicator 
 8 | Battery | Space to insert battery 
 9 | Protection | Casing
+## Activity - 2 : Function Tree
+
+![mechanical clock 2](https://user-images.githubusercontent.com/104998831/169556487-c20df09c-b5f2-444b-8651-09a298565538.png)
+
+
 
 
 ## Activity - 3 : Morphological Chart
