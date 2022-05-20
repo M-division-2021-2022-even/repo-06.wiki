@@ -36,8 +36,8 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 5 | Show day | Flipping cards | Rotating display |   | Digital  
 6 | Casing | Metal case | Plastic/fiber case | Glass casing | Wooden case
 7 | Display time | Roman numbers ![image](https://user-images.githubusercontent.com/105104772/169508309-dc3d6e14-da27-4119-9688-4b7b78fabb1f.png) | Equations ![image](https://user-images.githubusercontent.com/105104772/169508581-b4be41c5-f206-4142-beb8-e0582ce80121.png)| Decodable numbers ![image](https://user-images.githubusercontent.com/105104772/169508426-32ec9469-0fb1-402d-94d2-d96d076107a7.png)  | In words ![image](https://user-images.githubusercontent.com/105104772/169508634-6929d025-de27-466a-85cd-b830345d0eea.png)
-8 | Visibility in dark | Radium dial | Digits flouroscent | Lightings ![image](https://user-images.githubusercontent.com/105104772/169508959-e4696763-0945-4bb0-8932-ffbe1feaaea9.png)| LED ![image](https://user-images.githubusercontent.com/105104772/169509011-187aa12e-deda-414b-bcf2-0ee826e8dbcf.png)
-9 | Turn on/off | Switch | Button ![image](https://user-images.githubusercontent.com/105104772/169509176-4fad5455-51eb-4d44-976d-8f6abfb519ae.png) | Mobile app ![image](https://user-images.githubusercontent.com/105104772/169509087-4fd8c954-bd42-45f7-bd4d-3940b796f338.png) | Bluetooth
+8 | Visibility in dark | Radium dial | Digits flouroscent  ![image](https://user-images.githubusercontent.com/105104772/169509011-187aa12e-deda-414b-bcf2-0ee826e8dbcf.png) | Lightings ![image](https://user-images.githubusercontent.com/105104772/169508959-e4696763-0945-4bb0-8932-ffbe1feaaea9.png)|LED![image](https://user-images.githubusercontent.com/104998831/169560369-f4e05456-cdd7-4f55-b991-a57fefda5238.png)
+9 | Turn on/off | Switch | Button ![image](https://user-images.githubusercontent.com/105104772/169509176-4fad5455-51eb-4d44-976d-8f6abfb519ae.png) | Mobile app ![image](https://user-images.githubusercontent.com/105104772/169509087-4fd8c954-bd42-45f7-bd4d-3940b796f338.png) | Bluetooth ![image](https://user-images.githubusercontent.com/105104772/169505275-cd03f5c1-dd83-4e5d-9db5-66ca60c49814.png)
 
 
 		
