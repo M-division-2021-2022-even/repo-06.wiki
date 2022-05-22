@@ -81,7 +81,7 @@ MECHANISM : rack and pinion mechanism with gears
 
 * The dials are electroluminescent and are activated and dimmed by touch.
 
-## The working clock is present in this video:
+* The working clock is present in this video:
  https://youtu.be/k7PHsrUM0Pw
 
  Project contains:-
@@ -211,7 +211,8 @@ https://www.instructables.com/Steampunk-Analog-Gauge-Moonphase-Clock/
  MECHANISM:
 
  It works on the principle of gear mechanism where there are 3 compound gears showing timing in an analog clock using arduino
-# Mechanical Chain Clock
+
+5. TITLE: Mechanical Chain Clock
 
 
 
