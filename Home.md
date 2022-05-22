@@ -215,14 +215,13 @@ https://www.instructables.com/Steampunk-Analog-Gauge-Moonphase-Clock/
 5. TITLE: Mechanical Chain Clock
 
 
-
-## link(Source)-https://www.instructables.com/Chain-Clock/
+ link(Source)-https://www.instructables.com/Chain-Clock/
 
 
 ![mechanical clock](https://user-images.githubusercontent.com/105104772/167862006-908f06fe-a36a-41df-8a6f-b1c35eca3b5e.jpg)
 
 
- # PCB Prototype
+PCB Prototype:
 
 ![mechanical clock 1](https://user-images.githubusercontent.com/105104772/167862933-b28a7ebb-f1fe-4df2-a412-73d969168e22.jpg)
 
