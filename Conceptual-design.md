@@ -55,7 +55,7 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 ![image](https://user-images.githubusercontent.com/105104772/170023502-084f4a07-965a-4cfd-b30f-44730ad49591.png)
 
-## Design 4 ( partial display clock)
+## Design 4 ( Partial Display Clock)
 
 ![WhatsApp Image 2022-05-24 at 8 03 45 PM](https://user-images.githubusercontent.com/104998831/170062461-d1668fc4-0929-4bc5-a66a-08cdf34684da.jpeg)
 
