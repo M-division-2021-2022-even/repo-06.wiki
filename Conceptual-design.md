@@ -57,6 +57,9 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 ## Design 4 ( partial display clock)
 
+![WhatsApp Image 2022-05-24 at 8 03 45 PM](https://user-images.githubusercontent.com/104998831/170062461-d1668fc4-0929-4bc5-a66a-08cdf34684da.jpeg)
+
+
 
 
 
