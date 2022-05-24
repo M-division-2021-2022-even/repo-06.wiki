@@ -40,6 +40,27 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 9 | Show day | Flipping cards ![image](https://user-images.githubusercontent.com/105104772/169660729-181275ef-bc05-4834-80db-5b086273b13d.png) | Rotating display |   | Digital 
 
 
+
+## Design 1(Linear Clock)
+
+![image](https://user-images.githubusercontent.com/105104772/170023225-8b95d8b6-602a-4750-b375-cf3ef0284a98.png)
+
+
+## Design 2(Voltmeter Clock)
+
+
+![image](https://user-images.githubusercontent.com/105104772/170023408-0267053d-4c02-4fc4-a655-696fe87c54e5.png)
+
+
+
+## Design 3(Chain Clock)
+
+
+![image](https://user-images.githubusercontent.com/105104772/170023502-084f4a07-965a-4cfd-b30f-44730ad49591.png)
+
+
+
+
 		
   
 
