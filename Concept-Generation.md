@@ -1,5 +1,5 @@
 # Team Number - 06		
-## Activity 1			
+## 4.1 Establishing Functions 		
 Sl no | Functions from User Perspective | Functions from Designer perspective
 -- | -- | --
 1 | Show time | Display hours
@@ -18,14 +18,14 @@ Sl no | Functions from User Perspective | Functions from Designer perspective
   |  |   | Button to turn on/off the indicator 
 8 | Battery | Space to insert battery 
 9 | Protection | Casing
-## Activity - 2 : Function Tree
+## 4.2: Function Tree
 
 ![mechanical clock 2](https://user-images.githubusercontent.com/104998831/169556487-c20df09c-b5f2-444b-8651-09a298565538.png)
 
 
 
 
-## Activity - 3 : Morphological Chart
+## 4.3 : Morphological Chart
 	
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | --
@@ -38,24 +38,29 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 7 | Visibility in dark | Radium dial![WhatsApp Image 2022-05-22 at 11 53 49 AM](https://user-images.githubusercontent.com/104998831/169682867-b12a76b8-3527-406f-88e5-62586e4d6fad.jpeg)| Digits flouroscent  ![image](https://user-images.githubusercontent.com/105104772/169509011-187aa12e-deda-414b-bcf2-0ee826e8dbcf.png) | Lightings ![image](https://user-images.githubusercontent.com/105104772/169508959-e4696763-0945-4bb0-8932-ffbe1feaaea9.png)|LED![image](https://user-images.githubusercontent.com/104998831/169560369-f4e05456-cdd7-4f55-b991-a57fefda5238.png)
 8 | Turn on/off | Switch![WhatsApp Image 2022-05-22 at 10 21 55 PM](https://user-images.githubusercontent.com/104998831/169706564-6234ff1e-5b44-4087-9c62-63218e67c2f8.jpeg)| Button ![image](https://user-images.githubusercontent.com/105104772/169509176-4fad5455-51eb-4d44-976d-8f6abfb519ae.png) | Mobile app ![image](https://user-images.githubusercontent.com/105104772/169509087-4fd8c954-bd42-45f7-bd4d-3940b796f338.png) | Bluetooth ![image](https://user-images.githubusercontent.com/105104772/169505275-cd03f5c1-dd83-4e5d-9db5-66ca60c49814.png)
 
-## Design 1(Linear Clock)
+# Generated Concept
+## Design 1
+(Linear Clock)
 
 ![image](https://user-images.githubusercontent.com/105104772/170023225-8b95d8b6-602a-4750-b375-cf3ef0284a98.png)
 
 
-## Design 2(Voltmeter Clock)
+## Design 2
+(Voltmeter Clock)
 
 
 ![image](https://user-images.githubusercontent.com/105104772/170023408-0267053d-4c02-4fc4-a655-696fe87c54e5.png)
 
 
 
-## Design 3(Chain Clock)
+## Design 3
+(Chain Clock)
 
 
 ![image](https://user-images.githubusercontent.com/105104772/170023502-084f4a07-965a-4cfd-b30f-44730ad49591.png)
 
-## Design 4 ( Partial Display Clock)
+## Design 4 
+( Partial Display Clock)
 
 ![WhatsApp Image 2022-05-24 at 8 03 45 PM](https://user-images.githubusercontent.com/104998831/170062461-d1668fc4-0929-4bc5-a66a-08cdf34684da.jpeg)
 
