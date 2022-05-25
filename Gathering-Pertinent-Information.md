@@ -1,6 +1,3 @@
-##  PERTINENT INFORMATION
-
-
 
 1. Linear clock
 
