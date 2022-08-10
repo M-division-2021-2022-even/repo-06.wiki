@@ -13,6 +13,8 @@ Images of sprint 2:
 # 7.3 Sprint 3:
 
 Images of sprint 3:
+![image](https://user-images.githubusercontent.com/104998831/183818489-cbf27cfb-8b23-4a2d-afbe-e82e88eb86fb.png)
+
 
 
 
